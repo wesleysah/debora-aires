@@ -430,3 +430,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+/* Logo com o símbolo DA no topo e no rodapé */
+.brand { width: 227px; height: 43px; }
+.footer-logo { width: 170px; }
+h1.titulo-longo em { white-space: nowrap; }
+.hero-description { text-wrap: balance; }
+h1.titulo-longo { font-size: clamp(46px, 5vw, 70px); line-height: 1.08; }
+@media (max-width: 900px) { .brand { width: 211px; height: 40px; } }
+@media (max-width: 560px) { .brand { width: 200px; height: 38px; } .footer-logo { width: 160px; } h1.titulo-longo { font-size: clamp(40px, 11.6vw, 52px); } }
